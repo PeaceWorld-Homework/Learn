@@ -1,0 +1,19 @@
+{
+  "name": "とける。学習タイマー",
+  "short_name": "とける。",
+  "description": "問題を解く時間と教訓を記録する学習タイマー",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1769e0",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
